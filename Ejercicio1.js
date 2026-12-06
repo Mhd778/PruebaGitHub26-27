@@ -1,4 +1,3 @@
-
 let numeroEntero = 1357;
 let numeroDecimal = 135.7;
 let numeroCientifico = 135e7;
@@ -10,7 +9,7 @@ console.log("Numero decimal: " + numeroDecimal);
 console.log("Numero cientifico: " + numeroCientifico);
 console.log("Numero Octal: " + numeroOctal);
 console.log("Numero hexadecimal: " + numeroHexadecimal);
-ªªªªªªªªªªªªªªªªªªªªªªª
+ªªªªªªªªªªªªªªªªªªªªªªª;
 //1. Obtener fecha de Hoy
 
 let fechaHoy = new Date();
@@ -37,4 +36,3 @@ const diasRestantes = Math.ceil(diferencia / (1000 * 60 * 60 * 24));
 
 console.log(`Quedan ${diasRestantes} dias para fin de Curso.`);
 console.log(`La fecha actual es ${fechaHoy}`);
->>>>>>> CSS

@@ -79,4 +79,3 @@ if (
     alert("No hay años en los que tu cumpleaños caiga en domingo.");
   }
 }
->>>>>>> CSS
