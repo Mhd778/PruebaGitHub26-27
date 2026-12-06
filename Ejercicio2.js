@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+//<<<<<<< HEAD
 let nombre = "Mohamed";
 let apellido = "Maous";
 let edad = 38;
@@ -37,7 +37,7 @@ alert("'123' === 123: " + operacion8);
 
 let operacion9 = parseInt("123") === 123;
 alert("parsInt('123' === 123: " + operacion9);
-=======
+////////////////////////////=======
 //1. Pedir el dia y el mes de cumpleaños
 const dia = Number(prompt("Introduce el día de tu cumpleaños:"));
 const mes = Number(prompt("Introduce el mes de tu cumpleaños:"));
