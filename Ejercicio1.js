@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 let numeroEntero = 1357;
 let numeroDecimal = 135.7;
 let numeroCientifico = 135e7;
@@ -10,7 +10,7 @@ console.log("Numero decimal: " + numeroDecimal);
 console.log("Numero cientifico: " + numeroCientifico);
 console.log("Numero Octal: " + numeroOctal);
 console.log("Numero hexadecimal: " + numeroHexadecimal);
-=======
+ªªªªªªªªªªªªªªªªªªªªªªª
 //1. Obtener fecha de Hoy
 
 let fechaHoy = new Date();
